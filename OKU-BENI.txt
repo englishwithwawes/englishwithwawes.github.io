@@ -1,0 +1,7 @@
+WAWES - Netlify'a yükleme
+1. Bu zip'i aç. İçinde index.html, manifest.json, sw.js ve iki simge var.
+2. Netlify'da projeni aç, Deploys sekmesine git.
+3. Klasörü (zip'in içindekileri değil, açılmış klasörün kendisini) "Drag and drop your project folder here" kutusuna bırak.
+4. Adresi telefonda Chrome ile aç, menüden "Uygulamayı yükle" de. iPhone'da Safari > Paylaş > Ana Ekrana Ekle.
+Not: Wawi sohbeti bu kopyada çalışmaz. İlerlemeni claude.ai sürümünden Profil > Yedekle / geri yükle ile taşıyabilirsin.
+Uygulamayı güncellersen sw.js içindeki CACHE adını (wawes-v3) değiştir, böylece telefonlar yeni sürümü alır.
